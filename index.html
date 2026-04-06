@@ -1,11 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Servicios Informáticos de [Tu Nombre]</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Incluye un archivo CSS para estilos -->
 </head>
 <body>
-    
+    <header>
+        <h1>Servicios Informáticos de [Tu Nombre]</h1>
+        <nav>
+            <ul>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#contact">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="services">
+        <h2>Nuestros Servicios</h2>
+        <ul>
+            <li>Soporte Técnico</li>
+            <li>Desarrollo Web</li>
+            <li>Redes y Seguridad</li>
+            <li>Consultoría IT</li>
+        </ul>
+    </section>
+
+    <section id="about">
+        <h2>¿Quién soy?</h2>
+        <p>Breve biografía y experiencia.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contáctanos</h2>
+        <form action="enviar.php" method="POST">
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Mensaje:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Información de contacto y enlaces a redes sociales.</p>
+    </footer>
 </body>
 </html>
